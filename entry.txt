@@ -1,0 +1,1 @@
+v1.0.4 — Fixed: the chair that quietly became a wardrobe now holds 14 coats, 3 bags, and zero people. Seating support removed.
